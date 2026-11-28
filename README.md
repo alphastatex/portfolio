@@ -19,6 +19,7 @@
 - ☕ **[Кофейня Омбре](https://alphastatex.github.io/ombre-coffee/)** — лендинг с системой бронирования, CRM-админкой и Telegram-ботом. Защита Zero Trust, Cloudflare Turnstile.
 - 💈 **[Барбершоп BRUTAL STYLE](https://alphastatex.github.io/barbershop/)** — бруталистичный лендинг с Telegram Mini App и защитой форм от спама.
 - 🎮 **[NEON ARENA](https://alphastatex.github.io/neon-arena/)** — продающий лендинг киберспортивного клуба. Премиум-интерактив: Canvas 2D частицы, Web Audio API, кастомный курсор, GSAP ScrollTrigger.
+- 🪑 **[PAZZ](https://alphastatex.github.io/pazz/)** — демо-кейс вымышленного бренда мебели. Editorial-сетка, каталог на 8 позиций и 2.5D-сцена шип-паза на CSS/GSAP: бруски сходятся по скроллу, лаймовый выезд и заливка. QA через Playwright и Lighthouse-бюджеты.
 
 ## 🛠 Стек
 
