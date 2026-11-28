@@ -1,8 +1,9 @@
 # Портфолио · Иван (Alphastatex)
 
-Минималистичная страница-визитка в стиле редакционного дизайна (Editorial Minimalism). Философия - безопасная разработка, сложный интерактива и CI/CD.
+Минималистичная страница-визитка в стиле редакционного дизайна (Editorial Minimalism). Философия — безопасная разработка, сложный интерактив и CI/CD.
 
-**Live:** [https://alphastatex.github.io/portfolio/](https://alphastatex.github.io/portfolio/)
+**Live:** [https://alphastatex.github.io/portfolio/](https://alphastatex.github.io/portfolio/)  
+**Обновлено:** 28.11.2026 — добавлен кейс PAZZ.
 
 ## 🚀 Фишки и Интерактив
 
@@ -23,10 +24,14 @@
 
 ## 🛠 Стек
 
-- **Frontend:** HTML5 / CSS3, Vanilla JS (ES6+), TypeScript (JSDoc), GSAP (ScrollTrigger).
-- **Backend & Security:** Cloudflare Workers, Cloudflare KV, Cloudflare Turnstile, Telegram Bot API, Zero Trust (HMAC-SHA256).
-- **Tools & Deploy:** Git, GitHub Actions (CI/CD), Vitest, Playwright, Wrangler.
+- **Портфолио:** HTML5 / CSS3, Vanilla JS (ES6+), GSAP (ScrollTrigger), GitHub Actions.
+- **Кейсы в портфолио:** Cloudflare Workers / KV / Turnstile, Telegram Bot API, Zero Trust (HMAC-SHA256), Vitest, Playwright, Wrangler.
+- **Инструменты:** Git, GitHub Actions (CI/CD), Biome, JSDoc-типизация.
 
 ## ⚙️ Деплой
 
 Статика размещена на GitHub Pages. Автоматизация сборки и деплоя настроена через GitHub Actions (срабатывает при пуше в ветку `main`).
+
+## 🔗 Смотрите также
+
+- [ALPHASTATES 3D Portfolio](https://alphastatex.github.io/alpha-3d/) — те же кейсы в 3D-витрине со scroll-превью карточек.
