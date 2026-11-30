@@ -3,7 +3,7 @@
 Минималистичная страница-визитка в стиле редакционного дизайна (Editorial Minimalism). Философия — безопасная разработка, сложный интерактив и CI/CD.
 
 **Live:** [https://alphastatex.github.io/portfolio/](https://alphastatex.github.io/portfolio/)  
-**Обновлено:** 28.11.2026 — добавлен кейс PAZZ.
+**Обновлено:** 30.11.2026 — добавлен кейс FORM & SPACE.
 
 ## 🚀 Фишки и Интерактив
 
@@ -21,6 +21,7 @@
 - 💈 **[Барбершоп BRUTAL STYLE](https://alphastatex.github.io/barbershop/)** — бруталистичный лендинг с Telegram Mini App и защитой форм от спама.
 - 🎮 **[NEON ARENA](https://alphastatex.github.io/neon-arena/)** — продающий лендинг киберспортивного клуба. Премиум-интерактив: Canvas 2D частицы, Web Audio API, кастомный курсор, GSAP ScrollTrigger.
 - 🪑 **[PAZZ](https://alphastatex.github.io/pazz/)** — демо-кейс вымышленного бренда мебели. Editorial-сетка, каталог на 8 позиций и 2.5D-сцена шип-паза на CSS/GSAP: бруски сходятся по скроллу, лаймовый выезд и заливка. QA через Playwright и Lighthouse-бюджеты.
+- **[FORM & SPACE](https://alphastatex.github.io/form-space/)** — портфолио-кейс вымышленного архитектурного бюро. MPA на Vite + Three.js: WebGL-hero со scroll-орбитой и fallback, RU/EN, WebP/AVIF на сборке, page transitions, интерактивный SVG-план и a11y. Изображения — концепт-визуализации.
 
 ## 🛠 Стек
 
